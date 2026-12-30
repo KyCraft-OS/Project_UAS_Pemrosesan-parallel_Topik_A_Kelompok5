@@ -45,7 +45,7 @@ Proyek Akhir Mata Kuliah Pemrograman Paralel – Kelompok 5 (Topik A).
    ```
 
 4. **Menjalankan benchmark & pembuatan grafik:**
-   - **CPU lokal:** `python bench/run_cpu_benchmark.py` (benchmark penuh) dan `python bench/demo_live.py` (demo live cepat).
+   - **CPU lokal:** `python bench/run_cpu_benchmark.py` (benchmark penuh) dan `python bench/demo_live.py`.
    - **GPU (Colab T4):** buka dan jalankan seluruh sel di `bench/gpu_benchmark_topik_a.ipynb`.
    - **Analisis metrik:** `python results/analyze_metrics.py`
    - **Pembuatan grafik:** `python results/plot_results.py`
