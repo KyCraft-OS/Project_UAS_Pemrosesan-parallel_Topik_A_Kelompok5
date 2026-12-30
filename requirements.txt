@@ -5,3 +5,5 @@ pandas
 matplotlib
 psutil
 cupy-cuda12x[ctk]
+
+threadpoolctl
