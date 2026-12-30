@@ -13,7 +13,7 @@ Proyek Akhir Mata Kuliah Pemrograman Paralel – Kelompok 5 (Topik A).
 | Model CPU | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel (AMD64, 1700 MHz) | x86_64 |
 | Core Fisik / Logis | 10 fisik / 12 logis | 1 fisik / 2 logis |
 | RAM | 31.7 GB | 12.67 GB |
-| Model GPU & VRAM | - (uji CPU lokal) | Tesla T4 (14.56 GB VRAM, CUDA Runtime 13000) |
+| Model GPU & VRAM |  (uji CPU lokal) | Tesla T4 (14.56 GB VRAM, CUDA Runtime 13000) |
 | Sistem Operasi (OS) | Windows-11-10.0.26300-SP0 | Linux-6.6.159+-x86_64-with-glibc2.39 |
 | Versi Python & GIL | Python 3.14.7 (64 bit, AMD64) | Python 3.13.18 (GIL aktif: `true`) |
 | Mode Daya / Charger | [Belum tercatat di JSON] | Cloud VM (Google Colab) |
