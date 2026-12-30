@@ -10,14 +10,14 @@ Proyek Akhir Mata Kuliah Pemrograman Paralel – Kelompok 5 (Topik A).
 ## Spesifikasi Lingkungan Eksperimen
 | Komponen | Mesin CPU Lokal | Mesin GPU Cloud (Google Colab T4) |
 | :--- | :--- | :--- |
-| Model CPU | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel (AMD64, 1700 MHz) | x86_64 |
+| Model CPU | Intel Core i7-1255U (2 P-core + 8 E-core, 10 fisik / 12 logis, L3 12 MB, hingga 4,7 GHz) | x86_64 |
 | Core Fisik / Logis | 10 fisik / 12 logis | 1 fisik / 2 logis |
 | RAM | 31.7 GB | 12.67 GB |
 | Model GPU & VRAM | Uji CPU lokal | Tesla T4 (14.56 GB VRAM, CUDA Runtime 13000) |
 | Sistem Operasi (OS) | Windows-11-10.0.26300-SP0 | Linux-6.6.159+-x86_64-with-glibc2.39 |
-| Versi Python & GIL | Python 3.14.7 (64 bit, AMD64) | Python 3.13.18 (GIL aktif: `true`) |
-| Mode Daya / Charger | Tercolok charger/ High Perfomance | Cloud VM (Google Colab) |
-| Versi Pustaka Utama | NumPy 2.5.5, SciPy 1.18.1, Numba 0.68.1, Pandas 3.1.2, Matplotlib 3.11.2 | CuPy 14.0.1, NumPy 2.4.6 |
+| Versi Python & GIL | Python 3.14.7 (64-bit, GIL aktif: `true`) | Python 3.13.18 (GIL aktif: `true`) |
+| Mode Daya / Charger | Tercolok charger / Best Performance | Cloud VM (Google Colab) |
+| Versi Pustaka Utama | NumPy 2.5.5, SciPy 1.18.1, Numba 0.68.1, Pandas 3.1.2, Matplotlib 3.11.2, Threadpoolctl 3.8.0 | CuPy 14.0.1, NumPy 2.4.6 |
 
 ## Struktur Repositori
 - `bench/` — Skrip benchmark & pengujian dan notebook benchmark GPU Colab T4 (`bench/gpu_benchmark_topik_a.ipynb`)
