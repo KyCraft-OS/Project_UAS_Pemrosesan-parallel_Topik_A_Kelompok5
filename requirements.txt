@@ -1,0 +1,7 @@
+numpy<2.6
+scipy
+numba
+pandas
+matplotlib
+psutil
+cupy-cuda12x[ctk]

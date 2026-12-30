@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-30T11:16:00.678864+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "cpu_arch": "AMD64",
+  "cpu_processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "physical_cores": 10,
+  "logical_cores": 12,
+  "cpu_freq_mhz": {
+    "current": 1700.0,
+    "min": 0.0,
+    "max": 1700.0
+  },
+  "ram_total_gb": 31.7
+}
