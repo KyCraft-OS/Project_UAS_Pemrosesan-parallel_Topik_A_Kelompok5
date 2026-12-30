@@ -32,16 +32,20 @@ Proyek Akhir Mata Kuliah Pemrograman Paralel – Kelompok 5 (Topik A).
    ```bash
    pip install -r requirements.txt
    ```
+
 2. **Verifikasi & pembangkitan dataset lokal (seed 2026):**
    ```bash
-   python data/download_verified_datasets.py --verify
+   python data/download_verified_datasets.py freeze --topik A --out data/verified
+   python data/download_verified_datasets.py verify --topik A --out data/verified
    ```
+
 3. **Uji kebenaran output (`< 1e-4`):**
    ```bash
    python tests/test_correctness.py
    ```
+
 4. **Menjalankan benchmark & pembuatan grafik:**
-   - **CPU lokal:** jalankan perintah benchmark di folder `bench/` (sesuai skrip utama kelompok).
+   - **CPU lokal:** `python bench/run_cpu_benchmark.py` (benchmark penuh) dan `python bench/demo_live.py` (demo live cepat).
    - **GPU (Colab T4):** buka dan jalankan seluruh sel di `bench/gpu_benchmark_topik_a.ipynb`.
    - **Analisis metrik:** `python results/analyze_metrics.py`
    - **Pembuatan grafik:** `python results/plot_results.py`
