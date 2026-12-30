@@ -27,9 +27,10 @@ Proyek Akhir Mata Kuliah Pemrograman Paralel – Kelompok 5 (Topik A).
 - `tests/` — Uji kebenaran output (< 1e-4)
 
 ## Cara Reproduksi
-1. **Instalasi dependensi dari lock file:**
+
+1. **Instalasi dependensi:**
    ```bash
-   pip install -r requirements.lock
+   pip install -r requirements.txt
    ```
 2. **Verifikasi & pembangkitan dataset lokal (seed 2026):**
    ```bash
