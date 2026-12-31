@@ -107,7 +107,30 @@ def plot_runtime_breakeven(cpu_med, gpu_med):
         ax.set_title(f"{OP_TITLES[op]} — Waktu Eksekusi & Break-Even")
         ax.set_xlabel("Ukuran Sinyal ($N$ sampel)")
         ax.set_ylabel("Median Waktu Eksekusi (ms, skala log)")
-        ax.legend(loc="best", frameon=True)
+
+        if op == "fft":
+            be_n = 100_000
+            be_text = "Break-even\n($N = 10^5$)"
+            offset = (18, -34)
+        else:
+            be_n = 10_000
+            be_text = "GPU unggul\nsejak $N = 10^4$"
+            offset = (20, -28)
+
+        be_y = gpu.loc[be_n, "total_ms"]
+        ax.annotate(
+            be_text,
+            xy=(be_n, be_y),
+            xytext=offset,
+            textcoords="offset points",
+            fontsize=8,
+            color="#b22222",
+            fontweight="bold",
+            bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#d62728", alpha=0.92),
+            arrowprops=dict(arrowstyle="->", color="#d62728", lw=1.2),
+        )
+
+        ax.legend(loc="upper left", frameon=True)
 
     fig.tight_layout()
     out = FIG_DIR / "fig2_runtime_breakeven.png"
@@ -117,7 +140,7 @@ def plot_runtime_breakeven(cpu_med, gpu_med):
 
 
 def plot_gpu_breakdown(gpu_med):
-    fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.4), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.5), sharey=True)
     x = np.arange(len(N_ORDER))
     labels = [N_LABELS[n] for n in N_ORDER]
 
@@ -143,12 +166,12 @@ def plot_gpu_breakdown(gpu_med):
 
         ax.set_xticks(x)
         ax.set_xticklabels(labels)
-        ax.set_ylim(0, 105)
+        ax.set_ylim(0, 118)
         ax.set_title(f"{OP_TITLES[op]} — Proporsi Waktu GPU")
         ax.set_xlabel("Ukuran Sinyal ($N$ sampel)")
         if col == 0:
             ax.set_ylabel("Proporsi Waktu Total GPU (%)")
-        ax.legend(loc="upper right", frameon=True)
+        ax.legend(loc="upper center", ncol=3, frameon=True, fontsize=8)
 
     fig.tight_layout()
     out = FIG_DIR / "fig3_gpu_breakdown.png"
